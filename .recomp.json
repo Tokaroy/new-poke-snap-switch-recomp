@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "New Pokémon Snap",
+  "wikidata": "Q96357198",
+  "system": "Switch",
+  "type": "recomp",
+  "original": { "revision": "2.0.1" },
+  "project": "New Pokémon Snap Switch Recomp",
+  "status": "released",
+  "targets": ["Windows"],
+  "approach": "AArch64 code lifted to C and built with clang, on a hand-written Horizon OS runtime with NVN translated to Vulkan",
+  "maintainers": [{ "name": "finalpantasy", "link": "https://github.com/finalpantasy" }],
+  "notes": "Early playable: all 14 courses play to the end, with scoring, saves, mods and a course editor. No full human playthrough yet. Next: a playthrough, the Wurmple photo bug and high-refresh frame pacing."
+}
