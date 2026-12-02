@@ -2,7 +2,7 @@
   <img src="docs/logo/snap-recomp-logo.svg" alt="Snap Recomp: native PC recompilation" width="600">
 </p>
 
-<h1 align="center">New Poke Snap Switch Recomp</h1>
+<h1 align="center">New Pokémon Snap Recomp</h1>
 
 <p align="center">
   <b>Snap Recomp: a native Windows PC static recompilation (recomp) of a 2021 Switch photography game. Works with your own copy of New Pokémon Snap 2.0.1.</b><br>
@@ -22,7 +22,7 @@
   <a href="#status">Status</a> ·
   <a href="#features">Features</a> ·
   <a href="#screenshots">Screenshots</a> ·
-  <a href="#build-it-yourself">Download</a> ·
+  <a href="#download-and-install-windows">Download and install</a> ·
   <a href="#building">Building</a> ·
   <a href="#running-and-settings">Running</a> ·
   <a href="#testing">Testing</a> ·
@@ -38,6 +38,8 @@
 
 > [!IMPORTANT]
 > This repository holds source code only: no game files, keys, extracted assets or generated game code. You must supply your own legally dumped copy of version 2.0.1 (version 262144).
+
+**[Download the latest Windows setup](https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/latest)** (`SnapRecomp.exe`). The setup accepts extracted `main`, `sdk` and RomFS files. If you start from a base XCI/NSP, also supply the 2.0.1 update and `prod.keys`. Choose the files and press Build; no game data is included.
 
 ## Status
 
@@ -206,7 +208,7 @@ Each pair is captured at the same point on the ride, so the camera matches; the 
 <img src="docs/screenshots/compare/upscalers.webp" alt="Florio at 4K output with DLSS, FSR and XeSS Quality" width="100%">
 <img src="docs/screenshots/compare/upscalers-zoom.webp" alt="Grass at 2x with DLSS, FSR and XeSS Quality" width="100%">
 
-## Build it yourself
+## Download and install (Windows)
 
 The [latest release](https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/latest) is one file, `SnapRecomp.exe`. Put it in a folder of its own and double-click it. The first time it is the setup: pick your game folder and press Build, and it turns your own copy of New Pokémon Snap 2.0.1 into the game. After that the same exe starts the game. The build, your saves, settings and logs all stay in that folder, so deleting the folder removes everything ([docs/install-folder.md](docs/install-folder.md)). Setup takes a folder of extracted files (`main`, `sdk`, RomFS) or a folder with your dumped base game (XCI or NSP), the 2.0.1 update NSP and your `prod.keys`. It reads them in place and extracts only what it needs. The exe holds only our code and prebuilt runtime objects, no game data. The command-line builder is inside it: setup unpacks it to `setup\app\<version>` next to the exe. See the license and release-history notes below.
 
